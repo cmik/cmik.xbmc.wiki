@@ -28,6 +28,7 @@ Do not hesitate to share your feedbacks (ideas for new features, bug issues, etc
 
 ### How do I install the TFC.tv add-on?
 
+Watch tutorial: https://www.youtube.com/embed/8_yD8Nma5fM
 
 Add the following source in your File Manager : https://repo.cmik.me  (ex: name it "cmik.repo")
 >- Go to System > add-ons > install from zip
