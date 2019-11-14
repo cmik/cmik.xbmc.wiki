@@ -1,1 +1,2 @@
-Welcome to the cmik.xbmc wiki!
+# Welcome to cmik.xbmc wiki
+XBMC Repository for cmik add-ons
