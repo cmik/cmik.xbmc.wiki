@@ -1,12 +1,6 @@
 ## TFC.tv add-on
 This add-on allows you to access to TFC.tv to watch your favorite TFC (The Filipino Channel) shows, drama, sport, news and live channels with Kodi.
 
-## Disclaimer
-- This add-on for Kodi is not part of official apps proposed by TFC (iOS/Android/Roku) and Cmik is not related or affiliated by any kind to TFC.
-- TFC does not provide support for this add-on. Seek help from [TFC.tv Kodi community](https://forum.kodi.tv/showthread.php?tid=317008) or by reporting your issue in this Github project. 
-- This add-on does not provide “Pirated content” as it only allows to access TFC.tv content with **your TFC.tv personal account**. It does not allow you to access content not included in your plan.
-[Read more](https://addons.cmik.me/add-ons/tfc-tv/#disclaimer)
-
 **REPO (optional):**
 You can find my repo here where you can install TFC.tv add-on: 
 SHORT LINK: https://cmik.me/repozip
@@ -23,6 +17,13 @@ or https://github.com/cmik/cmik.xbmc/raw/master/downloads/plugin.video.tfctv/plu
 The source code is published on this [Github project](https://github.com/cmik/cmik.xbmc)
 
 Do not hesitate to share your feedbacks (ideas for new features, bug issues, etc...) about this add-on so we can improve it together.
+
+
+## Disclaimer
+- This add-on for Kodi is not part of official apps proposed by TFC (iOS/Android/Roku) and Cmik is not related or affiliated by any kind to TFC.
+- TFC does not provide support for this add-on. Seek help from [TFC.tv Kodi community](https://forum.kodi.tv/showthread.php?tid=317008) or by reporting your issue in this Github project. 
+- This add-on does not provide “Pirated content” as it only allows to access TFC.tv content with **your TFC.tv personal account**. It does not allow you to access content not included in your plan.
+[Read more](https://addons.cmik.me/add-ons/tfc-tv/#disclaimer)
 
 
 ## Q&A
